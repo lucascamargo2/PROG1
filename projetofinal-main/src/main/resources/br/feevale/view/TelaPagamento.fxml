@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane stylesheets="@estilo.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.feevale.view.TelaPagamentoController">
+
+    <VBox alignment="TOP_CENTER" prefHeight="800" prefWidth="430" spacing="25">
+
+        <padding>
+            <Insets bottom="30" left="30" right="30" top="80" />
+        </padding>
+
+        <!-- TÍTULO PRINCIPAL -->
+        <Label styleClass="titulo" text="Pagamento concluído!" />
+
+        <!-- SUBTÍTULO -->
+        <Label style="-fx-font-size: 16px; -fx-text-fill: #444;" text="Aguarde o chamado do seu número." />
+
+        <!-- Número do Pedido -->
+        <Label fx:id="lblNumeroPedido" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #234728;" text="Pedido nº 0" />
+
+        <!-- CARD → resumo dos itens -->
+        <VBox fx:id="boxResumo" prefWidth="330" spacing="10" style="-fx-padding: 15;" styleClass="item-card" />
+
+        <!-- TOTAL -->
+        <Label fx:id="lblTotal" style="-fx-padding: 10 0 0 0;" styleClass="total-label" text="Total: R$ 0,00" />
+
+        <!-- BOTÃO VOLTAR AO INÍCIO -->
+        <Button fx:id="btnInicio" style="-fx-pref-width: 260;" styleClass="botao-grande" text="Voltar ao início">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+
+    </VBox>
+
+</StackPane>

@@ -1,0 +1,24 @@
+package br.feevale.model;
+
+public class Cliente {
+
+    private int id;
+    private String nome;
+
+    public Cliente(int id, String nome) {
+        this.id = id;
+        this.nome = nome;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public Pedido iniciarPedido() {
+        return new Pedido();
+    }
+}

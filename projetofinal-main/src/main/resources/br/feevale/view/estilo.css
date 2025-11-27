@@ -1,0 +1,103 @@
+/* Fundo com textura */
+.root {
+    -fx-background-image: url("images/fundo.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Títulos */
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #234728;
+    -fx-padding: 10 0 5 0;
+}
+
+/* Logo */
+.logo-area {
+    -fx-padding: 20 0 10 0;
+}
+
+/* Card do item */
+.item-card {
+    -fx-background-color: rgba(255, 255, 255, 0.88);
+    -fx-background-radius: 14px;
+    -fx-padding: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.18), 8, 0, 0, 2);
+}
+
+/* Texto dentro do card */
+.item-nome {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #234728;
+}
+
+.item-preco {
+    -fx-font-size: 16px;
+    -fx-text-fill: #444;
+}
+
+/* Botões principais */
+.btn-principal {
+    -fx-background-color: #1f542b;
+    -fx-background-radius: 12px;
+    -fx-padding: 6 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-principal:hover {
+    -fx-background-color: #21602f;
+}
+
+/* Botão secundário */
+.btn-secundario {
+    -fx-background-color: #093b17;
+    -fx-background-radius: 12px;
+    -fx-padding: 6 14;
+    -fx-font-size: 14px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-secundario:hover {
+    -fx-background-color: #0b451c;
+}
+
+/* Botão Voltar */
+.btn-voltar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #1f542b;
+    -fx-border-width: 2px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-text-fill: #1f542b;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 10 20;
+}
+
+/* Total no carrinho */
+.total-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #234728;
+}
+
+/* Botões grandes */
+.botao-grande {
+    -fx-background-color: #1f542b;
+    -fx-background-radius: 16px;
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-padding: 12 10;
+    -fx-pref-width: 320;
+}
+
+.botao-grande:hover {
+    -fx-background-color: #1d4d27;
+}
