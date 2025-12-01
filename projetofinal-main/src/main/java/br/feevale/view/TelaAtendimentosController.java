@@ -20,6 +20,8 @@ public class TelaAtendimentosController {
     @FXML private Button btnAlterarStatus;
     @FXML private Button btnVoltar;
 
+    
+    
     @FXML
     public void initialize() {
 

@@ -33,12 +33,10 @@ public class ItemPedido {
     }
 
     public String getNome() {
-        // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'getNome'");
     }
 
     public Object getPreco() {
-        // TODO Auto-generated method stub
         throw new UnsupportedOperationException("Unimplemented method 'getPreco'");
     }
 }

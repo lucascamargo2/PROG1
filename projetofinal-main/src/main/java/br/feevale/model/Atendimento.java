@@ -34,4 +34,9 @@ public class Atendimento implements Atualizavel {
         return "#" + numero + " - " + status + " - " +
                 "R$ " + String.format("%.2f", pedido.getTotal());
     }
+
+    public String getValorFormatado() {
+    return "R$ " + String.format("%.2f", pedido.getTotal());
+    }
+
 }
